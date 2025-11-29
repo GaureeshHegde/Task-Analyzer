@@ -179,6 +179,14 @@ def detect_circular_dependencies(tasks):
   - JavaScript logic and API integration: 40 min
   - Testing and bug fixes: 5 min
 
+
+- **Bonus Features**: 2 hours
+  - Date Intelligence: 30 min
+  - Eisenhower Matrix: 45 min
+  - Testing and refinement: 45 min
+
+**Total Time with Bonuses**: ~6 hours
+
 - **Documentation**: 30 min
   - README writing: 20 min
   - Code comments: 10 min
@@ -187,7 +195,24 @@ def detect_circular_dependencies(tasks):
 
 ## 🎁 Bonus Features Implemented
 
-None - focused on core requirements and code quality over bonus features.
+### 1. Unit Tests (45 min) ✅
+- Comprehensive test suite with 8 tests covering all edge cases
+- Tests for urgency, effort, dependencies, circular detection
+- 100% pass rate on core algorithm functionality
+
+### 2. Date Intelligence (30 min) ✅
+- Weekend-aware urgency calculation
+- Business day counting (excludes Saturdays/Sundays)
+- More accurate real-world deadline prioritization
+- Automatic adjustment for tasks due on weekends
+
+### 3. Eisenhower Matrix View (45 min) ✅
+- 2D visualization of tasks by Urgency vs Importance
+- Four quadrants: Do First, Schedule, Delegate, Eliminate
+- Toggle between list view and matrix view
+- Color-coded quadrants with task categorization
+- Responsive grid layout for all screen sizes
+
 
 ## 🚀 Future Improvements
 
@@ -195,14 +220,11 @@ Given more time, I would implement:
 
 1. **Task Persistence**: Full CRUD API with database storage
 2. **User Authentication**: Multi-user support with task ownership
-3. **Date Intelligence**: Weekend/holiday awareness in urgency calculations
-4. **Eisenhower Matrix View**: 2D visualization of urgent vs important
-5. **Custom Weight Configuration**: Allow users to define their own strategy weights
-6. **Task History**: Track completed tasks and analyze productivity patterns
-7. **Dependency Graph Visualization**: Visual representation of task relationships
-8. **Recurring Tasks**: Support for daily/weekly repeating tasks
-9. **Tags and Filters**: Category-based organization and filtering
-10. **Mobile App**: Native mobile interface for on-the-go task management
+3. **Custom Weight Configuration**: Allow users to define their own strategy weights
+4. **Task History**: Track completed tasks and analyze productivity patterns
+5. **Dependency Graph Visualization**: Visual representation of task relationships
+6. **Recurring Tasks**: Support for daily/weekly repeating tasks
+7. **Tags and Filters**: Category-based organization and filtering
 
 ## 📁 Project Structure
 
